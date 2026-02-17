@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZERO_DAY - Hacker Resume</title>
+    <meta
+      name="description"
+      content="黑客风格个人简历页面，使用 Vanilla Web Development 开发。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="matrix-bg" aria-hidden="true"></canvas>
+
+    <header class="hero">
+      <p class="tag">/root/profile</p>
+      <h1 class="glitch" data-text="ZERO_DAY">ZERO_DAY</h1>
+      <p class="subtitle">Offensive Security Engineer | Web Exploit Researcher</p>
+      <div class="status-line">
+        <span>STATUS: ONLINE</span>
+        <span id="clock"></span>
+      </div>
+    </header>
+
+    <main class="terminal-card">
+      <section class="block">
+        <h2>&gt; ABOUT_ME</h2>
+        <p>
+          我是一名专注于 Web 安全与自动化渗透的工程师，擅长通过脚本化手段快速定位系统薄弱点，
+          并将攻防经验沉淀为可复用的安全流程。
+        </p>
+      </section>
+
+      <section class="block">
+        <h2>&gt; SKILLS</h2>
+        <ul class="skills">
+          <li>JavaScript / TypeScript / Python</li>
+          <li>Node.js / Express / Linux</li>
+          <li>Burp Suite / Nmap / Wireshark / Metasploit</li>
+          <li>XSS / SQLi / SSRF / 权限提升 / 日志审计</li>
+          <li>CI 安全扫描与漏洞修复流程建设</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2>&gt; EXPERIENCE</h2>
+        <article class="item">
+          <h3>Red Team Intern @ NightFox Lab</h3>
+          <p>2024.07 - 2024.12</p>
+          <p>
+            参与 12 次企业内网演练，自动化漏洞验证脚本覆盖率提升 40%，协助修复高危漏洞 30+
+            个。
+          </p>
+        </article>
+        <article class="item">
+          <h3>Security Engineer @ PhantomSec</h3>
+          <p>2025.01 - 至今</p>
+          <p>
+            负责业务系统安全基线落地，建立从漏洞发现到复测关闭的标准流程，平均修复周期缩短至
+            4.2 天。
+          </p>
+        </article>
+      </section>
+
+      <section class="block">
+        <h2>&gt; PROJECTS</h2>
+        <article class="item">
+          <h3>GhostTrace</h3>
+          <p>
+            用于 API 异常行为检测的日志分析工具，支持规则引擎与风险评分，帮助团队提前发现撞库与
+            扫描攻击。
+          </p>
+        </article>
+        <article class="item">
+          <h3>HexScan CLI</h3>
+          <p>
+            基于 Node.js 的轻量扫描脚本工具集，支持子域枚举、指纹识别和弱口令检测，适用于日常自查。
+          </p>
+        </article>
+      </section>
+
+      <section class="block">
+        <h2>&gt; CONTACT</h2>
+        <p>Email: zero_day@proton.example</p>
+        <p>GitHub: github.com/zero-day-lab</p>
+        <p>Location: Cyberspace Node-17</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Access Granted | Vanilla Web Development | GitHub Pages Ready</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
